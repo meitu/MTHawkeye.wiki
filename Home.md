@@ -121,6 +121,6 @@ MTHawkeye 上层的功能插件主要以性能侦测插件为主，也引入并�
 
 ## 开源地址
 
-- https://github.com/MTlab/MTHawkeye
-- https://github.com/MTlab/MTGLDebug
-- https://github.com/MTlab/MTAppenderFile
+- https://github.com/meitu/MTHawkeye
+- https://github.com/meitu/MTGLDebug
+- https://github.com/meitu/MTAppenderFile
